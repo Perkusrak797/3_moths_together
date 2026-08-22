@@ -95,7 +95,7 @@ export default function App() {
                 НАЧАТЬ
               </button>
               <div className="text-xs text-gray-500 mt-4">
-                Я тебя люблю!❤️
+                Я забыл о тебе забудь и ты о мне
               </div>
             </div>
           </div>
