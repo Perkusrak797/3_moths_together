@@ -80,11 +80,11 @@ export default function App() {
         {!isPlaying && !isGameOver && (
           <div className="absolute inset-0 bg-pink-100/80 flex flex-col items-center justify-center rounded-lg backdrop-blur-sm z-20">
             <h1 className="text-4xl md:text-5xl font-bold text-pink-600 mb-2 text-center drop-shadow-md" style={{ fontFamily: '"Press Start 2P", cursive' }}>
-              УЙДИ ИЗ МОЕЙ ЖИЗНИ АЛИНА!!!!!!
+              Я ЛЮБЛЮ ТЕБЯ ЕВА!!!
             </h1>
             <p className="text-gray-600 mb-8 text-center max-w-md px-4">
-              просто забудь об этой игре, считай что ее никогда не было.
-              я жалею что я вьебал столько сил на это а ты даже не поблагодарила
+              В честь трех месяцев наших отношений я хочу сделать тебе этот подарок!
+              Просто прыгай нажимая на экран и наслаждайся))
             </p>
             <div className="flex flex-col items-center gap-4">
                <button 
@@ -92,10 +92,10 @@ export default function App() {
                 onTouchStart={(e) => { e.stopPropagation(); startGame(); }}
                 className="bg-pink-500 hover:bg-pink-600 text-white font-bold py-3 px-8 rounded-full shadow-lg transform transition hover:scale-105 active:scale-95 flex items-center gap-2"
               >
-                НАЧАТЬ
+                ГАЗ!
               </button>
               <div className="text-xs text-gray-500 mt-4">
-                Я забыл о тебе забудь и ты о мне
+                нету подвоха, клянусь!))
               </div>
             </div>
           </div>
